@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi there, I'm GinaBarnes096 🙌
 
-<!--
-**GinaBarnes096/GinaBarnes096** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst · conversational Greek
 
-Here are some ideas to get you started:
+> Just a dev and a terminal. Mobile developer 🧠
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Learning Spanish & Italian
+- 🔭 Currently building a self-hosted dashboard
+- 📍 Based in Philadelphia
+- 🎯 Interested in performance and open source
+- 🌱 Learning Croatian and English
+- Big on gardening
+- Will happily debate editor themes
+
+_Have a good one!_
